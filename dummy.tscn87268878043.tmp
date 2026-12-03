@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c2x7tuxe3etmv"]
+
+[ext_resource type="Script" uid="uid://b7ku5qc1nd4sv" path="res://dummy.gd" id="1_xmspm"]
+[ext_resource type="Texture2D" uid="uid://43knwuhu0ie1" path="res://Enemy64.png" id="2_xmspm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xmspm"]
+size = Vector2(178, 164)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0umox"]
+size = Vector2(175, 167)
+
+[node name="DummyEnemy" type="CharacterBody2D" unique_id=1720455557]
+position = Vector2(-24, 14)
+script = ExtResource("1_xmspm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1145363486]
+scale = Vector2(2.796875, 2.6328125)
+texture = ExtResource("2_xmspm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1034915958]
+shape = SubResource("RectangleShape2D_xmspm")
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=1034486562]
+collision_mask = 4
+
+[node name="HurtboxShape" type="CollisionShape2D" parent="Hurtbox" unique_id=206745979]
+shape = SubResource("RectangleShape2D_0umox")
